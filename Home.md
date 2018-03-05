@@ -13,6 +13,7 @@ The software and associated documentation can be downloaded from ftp://sidads.co
 <h3> ldm configuration on current riverice.gina.alaska.edu </h3>
 
 sudo grep -v ^# /opt/ldm/etc/ldmd.conf
+<pre>
 EXEC	"pqact"
 EXEC	"rtstats -h rtstats.unidata.ucar.edu"
 
@@ -21,3 +22,4 @@ ALLOW	ANY	^[a-z].*\.unidata\.ucar\.edu\.?$
 
 ALLOW ANY (10.19.16.*) .* 
 ALLOW ANY (137.229.19.*) .* 
+</pre>
