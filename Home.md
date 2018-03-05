@@ -2,6 +2,7 @@ Welcome to the riverice-cookbook wiki!
 
 
 <h3>Software dependencies</h3>
+<pre>
 * MODIS Swath-to-grid Toolbox (ms2gt)
 https://nsidc.org/data/modis/ms2gt#obtaining
 The software and associated documentation can be downloaded from ftp://sidads.colorado.edu/pub/NSIDC/ms2gt0.5.tar.gz
@@ -9,7 +10,7 @@ The software and associated documentation can be downloaded from ftp://sidads.co
 * hdf5 
 * gcc
 * IDL or GDL (GNU Data Language)
-
+</pre>
 <h3> ldm configuration on current riverice.gina.alaska.edu </h3>
 
 sudo grep -v ^# /opt/ldm/etc/ldmd.conf
