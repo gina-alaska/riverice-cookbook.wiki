@@ -16,11 +16,9 @@ The software and associated documentation can be downloaded from ftp://sidads.co
 * install zlib
 sudo ./configure --prefix=/usr/local/zlib CFLAGS=-fPIC
 sudo make check install
-
 * install hdf5
 sudo ./configure --with-zlib=/usr/local/zlib --with-szlib=/usr/local/lib --prefix=/usr/local/hdf --disable-shared CC=/usr/bin/cc
 sudo make install
-
 * install netcdf
 sudo ./configure --with-hdf5=/usr/local/hdf5/gcc/1.10.2 --with-zlib=/usr/local/zlib --prefix=/usr/local/netcdf/gcc/hdf5-1.10.2/netcdf-4.6.1   
 sudo make
